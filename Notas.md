@@ -1,13 +1,13 @@
 ## Rutas
-/index.es.html
-/informacion/index.es.html
-/informacion/decalogo.es.html
-/informacion/tipologia.es.html
-/rutas/index.es.html
-/rutas/tite_de-sant-elm-a-la-trapa_cr_31_ficha.es
-/rutas/cr_48_mapas.es.html
-/rutas/cr_48_puntos.es.html
-/contacto/index.es.html
+- /index.es.html
+- /informacion/index.es.html
+- /informacion/decalogo.es.html
+- /informacion/tipologia.es.html
+- /rutas/index.es.html
+- /rutas/tite_de-sant-elm-a-la-trapa_cr_31_ficha.es
+- /rutas/cr_48_mapas.es.html
+- /rutas/cr_48_puntos.es.html
+- /contacto/index.es.html
 
 las rutas irán dentro del directorio `content``
 
